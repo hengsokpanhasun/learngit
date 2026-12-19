@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learn git add &amp; commit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>git add &amp; commit demo</h1>
+  <p>Click a file to edit it. Then add, then commit.</p>
+
+  <h3>1. Working directory (changed files)</h3>
+  <div class="box"><ul id="working"></ul></div>
+  <button id="addAll">git add .</button>
+  <button id="addOne">git add (click a file instead)</button>
+
+  <h3>2. Staging area (ready for next commit)</h3>
+  <div class="box"><ul id="staged"></ul></div>
+  <input id="msg" placeholder="commit message">
+  <button id="commit">git commit -m</button>
+
+  <h3>3. History</h3>
+  <div class="box"><ol id="history"></ol></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
