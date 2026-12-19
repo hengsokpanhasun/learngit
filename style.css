@@ -31,4 +31,4 @@ button:hover { background: #2c974b; }
 input { padding: .5rem; border: 1px solid #d0d7de; border-radius: 6px; }
 
 li { cursor: pointer; }
-li:hover { color:  #2da44e; }
+li:hover { color: black; }
